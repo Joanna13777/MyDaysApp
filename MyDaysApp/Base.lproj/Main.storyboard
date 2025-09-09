@@ -41,6 +41,9 @@
                                 <state key="normal" title="Результат">
                                     <color key="titleColor" red="0.86111760439999996" green="0.86111760439999996" blue="0.86111760439999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                 </state>
+                                <connections>
+                                    <action selector="resultButtonTapped" destination="BYZ-38-t0r" eventType="touchUpInside" id="f8b-b4-aN6"/>
+                                </connections>
                             </button>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ты наслаждаешься жизнью уже ... дней!" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DiX-HZ-JLc">
                                 <rect key="frame" x="71" y="620" width="251" height="43"/>
@@ -49,7 +52,10 @@
                                 <nil key="highlightedColor"/>
                             </label>
                             <datePicker contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" datePickerMode="date" style="wheels" translatesAutoresizingMaskIntoConstraints="NO" id="IoR-9p-QEy">
-                                <rect key="frame" x="36.666666666666657" y="314" width="320" height="216"/>
+                                <rect key="frame" x="37" y="314" width="320" height="216"/>
+                                <connections>
+                                    <action selector="dataPicker:" destination="BYZ-38-t0r" eventType="valueChanged" id="SUy-7i-jTr"/>
+                                </connections>
                             </datePicker>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
@@ -68,6 +74,14 @@
                             <constraint firstItem="HCd-jH-qVp" firstAttribute="top" secondItem="IoR-9p-QEy" secondAttribute="bottom" constant="20" id="zb4-Y2-sqj"/>
                         </constraints>
                     </view>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                            <integer key="value" value="12"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <outlet property="infoLabel" destination="DiX-HZ-JLc" id="MoO-7n-HJE"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
